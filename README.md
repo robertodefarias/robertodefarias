@@ -8,7 +8,7 @@
 <h1 align="center">Roberto de Farias</h1>
 
 <p align="center"><strong>Construí sozinho, em 6 meses, o sistema que opera o meu negócio.</strong><br>
-Ruby on Rails · 4 idiomas · 11 domínios · 3 moedas · 4.549 testes automatizados</p>
+Ruby on Rails · 4 idiomas · 11 domínios · 3 moedas · 6222 testes automatizados</p>
 
 <p align="center">Marca, Produto Digital e IA · Terapeuta há 26 anos · PT · EN · FR · ES<br>
 Florianópolis, Brasil · cidadania brasileira e canadense</p>
