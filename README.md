@@ -64,7 +64,7 @@ Um ecossistema de **quatro marcas num código só**, em Ruby on Rails sobre Post
 | Primeiro commit | 25 de março de 2026 |
 | Commits no `main` | 5.544 |
 | Pull Requests mergeados | 556 |
-| Testes automatizados | 4.549, em 629 arquivos, suíte sempre verde |
+| Testes automatizados | 6222, em 928 arquivos, suíte sempre verde |
 | Linhas de aplicação (Ruby, views, JS, CSS) | cerca de 296 mil |
 | Linhas de teste | cerca de 108 mil |
 | Models · Services · Controllers · Mailers · Jobs | 83 · 302 · 143 · 34 · 42 |
